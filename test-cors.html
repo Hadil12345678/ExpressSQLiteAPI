@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Test CORS</title>
+</head>
+<body>
+  <h1>Check Browser Console for API Data</h1>
+  <script>
+    // This fetches data from your API
+    fetch('http://localhost:3000/users')
+      .then(response => response.json())   // Parse JSON response
+      .then(data => console.log('Data received:', data)) // Print in console
+      .catch(error => console.error('Error:', error));
+  </script>
+</body>
+</html> 
